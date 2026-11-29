@@ -85,7 +85,7 @@ makeDodge($("#f-no"), () => { yesScale = Math.min(yesScale + 0.12, 2); $("#f-yes
 $("#f-yes").addEventListener("click", () => {
   $("#f-q").classList.add("hidden"); $("#f-btns").classList.add("hidden"); $("#f-no").style.display = "none";
   const r = $("#f-res"); r.classList.remove("hidden");
-  r.textContent = `Pak U, ${user}. Don't lie to me HAHAHA 🌈😂`;
+  r.textContent = `Pak U, ${user}. Don't lie to me HAHAHA 😂😂😂`;
   [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => beep(f, 0.2, "triangle"), i * 150));
 });
 
