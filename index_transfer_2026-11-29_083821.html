@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RonPrank 😈</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <!-- LOGIN / REGISTER -->
+  <section class="view card" id="v-auth">
+    <h1>Ron<span>Prank</span> 😈</h1>
+    <div class="tabs">
+      <button class="tab active" data-mode="login">Login</button>
+      <button class="tab" data-mode="register">Register</button>
+    </div>
+    <form id="auth-form" autocomplete="off">
+      <input id="a-name" placeholder="Your name" maxlength="20" required>
+      <input id="a-pass" type="password" placeholder="Password" maxlength="30" required>
+      <p id="a-msg" class="msg"></p>
+      <button class="btn main" id="a-submit">Login</button>
+    </form>
+    <p class="note">Don't use your real password. It's just for fun 😂</p>
+  </section>
+
+  <!-- MENU -->
+  <section class="view card hidden" id="v-menu">
+    <h1 id="hello">Hi!</h1>
+    <p>Pick one, if you dare 👀</p>
+    <div class="list">
+      <button class="btn main" data-go="friends">🤝 Are we friends?</button>
+      <button class="btn" data-go="virus">🦠 Virus Scan</button>
+      <button class="btn" data-go="crack">💥 Break My Screen</button>
+      <button class="btn" data-go="hack">💻 Hack Me</button>
+      <button class="btn" data-go="lie">🕵️ Lie Detector</button>
+      <button class="btn" data-go="scare">👻 Don't Open This</button>
+    </div>
+    <button class="btn ghost" id="logout">🚪 Logout</button>
+  </section>
+
+  <!-- ARE WE FRIENDS -->
+  <section class="view card hidden" id="v-friends">
+    <button class="btn ghost exit" data-go="menu">⬅ Exit</button>
+    <h1 id="f-q">Are we friends?</h1>
+    <div class="row" id="f-btns">
+      <button class="btn main" id="f-yes">Yes 🤝</button>
+      <button class="btn no" id="f-no">No 💔</button>
+    </div>
+    <h1 id="f-res" class="hidden"></h1>
+  </section>
+
+  <!-- VIRUS -->
+  <section class="view card hidden" id="v-virus">
+    <button class="btn ghost exit" data-go="menu">⬅ Exit</button>
+    <h1 id="vi-title">⚠ VIRUS DETECTED ⚠</h1>
+    <p id="vi-text">3 viruses found. Deleting all your files in</p>
+    <div class="big" id="vi-count">10</div>
+  </section>
+
+  <!-- CRACK -->
+  <section class="view card hidden" id="v-crack">
+    <button class="btn ghost exit" data-go="menu">⬅ Exit</button>
+    <h1 id="c-text">Tap the screen 😈</h1>
+    <div id="c-area"></div>
+  </section>
+
+  <!-- HACK -->
+  <section class="view card hidden" id="v-hack">
+    <button class="btn ghost exit" data-go="menu">⬅ Exit</button>
+    <pre id="h-term"></pre>
+  </section>
+
+  <!-- LIE DETECTOR -->
+  <section class="view card hidden" id="v-lie">
+    <button class="btn ghost exit" data-go="menu">⬅ Exit</button>
+    <h1>🕵️ Lie Detector</h1>
+    <p id="l-q">Press start and answer honestly.</p>
+    <div class="row" id="l-btns">
+      <button class="btn main" id="l-start">Start</button>
+    </div>
+    <h1 id="l-res"></h1>
+  </section>
+
+  <!-- SCARE -->
+  <section class="view card hidden" id="v-scare">
+    <button class="btn ghost exit" data-go="menu">⬅ Exit</button>
+    <h1 id="s-title">Don't press the button 🔇</h1>
+    <p id="s-text" class="note">(Warning: sound will play. Maybe lower the volume.)</p>
+    <button class="btn main" id="s-btn">Open the box</button>
+  </section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
